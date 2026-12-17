@@ -33,20 +33,23 @@
         <mxCell id="oZklaoCNATIf0NHkSC2_-2" parent="1" style="whiteSpace=wrap;html=1;" value="调价" vertex="1">
           <mxGeometry height="60" width="120" x="-130" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="oZklaoCNATIf0NHkSC2_-4" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-2">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-9" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-6" parent="1" style="whiteSpace=wrap;html=1;" value="总调价" vertex="1">
           <mxGeometry height="60" width="120" x="-230" y="340" as="geometry" />
         </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-11" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-8" parent="1" style="whiteSpace=wrap;html=1;" value="批次调价" vertex="1">
           <mxGeometry height="60" width="120" x="-40" y="340" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-10" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="调价的检索药品的进价取值DRUG_INFO_CHARGE的进价，售价取值drug_storage" vertex="1">
           <mxGeometry height="60" width="190" x="-265" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-12" parent="1" style="whiteSpace=wrap;html=1;" value="区域功能暂无，提交需求了&lt;span style=&quot;color: rgb(51, 204, 102); font-family: &amp;quot;Microsoft Yahei&amp;quot;, Arial, Helvetica, sans-serif, SimSun, SimHei, &amp;quot;STHeiti Light&amp;quot;; font-size: 13px; text-align: left; background-color: rgb(243, 248, 255);&quot;&gt;291599/&lt;/span&gt;&lt;span style=&quot;color: rgb(51, 204, 102); font-family: &amp;quot;Microsoft Yahei&amp;quot;, Arial, Helvetica, sans-serif, SimSun, SimHei, &amp;quot;STHeiti Light&amp;quot;; font-size: 13px; text-align: left; background-color: rgb(243, 248, 255);&quot;&gt;291598&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="-40" y="460" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
