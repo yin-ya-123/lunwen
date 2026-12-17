@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="M_I7_gdtBGbuAP7BTrmH">
-    <mxGraphModel dx="1201" dy="730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2028" dy="730" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -11,13 +11,42 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="KWuT6DPotYbBxiklzrfz-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="采购入库" vertex="1">
-          <mxGeometry height="60" width="120" x="340" y="110" as="geometry" />
+          <mxGeometry height="60" width="120" x="360" y="110" as="geometry" />
         </mxCell>
-        <mxCell id="KWuT6DPotYbBxiklzrfz-2" parent="1" style="whiteSpace=wrap;html=1;" value="西药/成药" vertex="1">
-          <mxGeometry height="60" width="120" x="260" y="230" as="geometry" />
+        <mxCell id="oZklaoCNATIf0NHkSC2_-3" edge="1" parent="1" source="KWuT6DPotYbBxiklzrfz-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oZklaoCNATIf0NHkSC2_-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="KWuT6DPotYbBxiklzrfz-2" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="1.西药/成药&lt;div&gt;2.可以在采购入库界面的进价框内手动修改进价已达到一药多价的目的&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="300" x="80" y="230" as="geometry" />
         </mxCell>
         <mxCell id="KWuT6DPotYbBxiklzrfz-4" parent="1" style="whiteSpace=wrap;html=1;" value="草药" vertex="1">
           <mxGeometry height="60" width="120" x="450" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-5" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-7" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oZklaoCNATIf0NHkSC2_-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-2" parent="1" style="whiteSpace=wrap;html=1;" value="调价" vertex="1">
+          <mxGeometry height="60" width="120" x="-130" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-4" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-9" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-6" parent="1" style="whiteSpace=wrap;html=1;" value="总调价" vertex="1">
+          <mxGeometry height="60" width="120" x="-230" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-8" parent="1" style="whiteSpace=wrap;html=1;" value="批次调价" vertex="1">
+          <mxGeometry height="60" width="120" x="-40" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-10" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="调价的检索药品的进价取值DRUG_INFO_CHARGE的进价，售价取值drug_storage" vertex="1">
+          <mxGeometry height="60" width="190" x="-265" y="460" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
