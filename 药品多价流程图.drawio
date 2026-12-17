@@ -51,6 +51,9 @@
         <mxCell id="oZklaoCNATIf0NHkSC2_-8" parent="1" style="whiteSpace=wrap;html=1;" value="批次调价" vertex="1">
           <mxGeometry height="60" width="120" x="-105" y="440" as="geometry" />
         </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-32" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-10" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="调价的检索药品的进价取值DRUG_INFO_CHARGE的进价，售价取值drug_storage" vertex="1">
           <mxGeometry height="60" width="190" x="-340" y="560" as="geometry" />
         </mxCell>
@@ -79,6 +82,9 @@
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-19" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="医生开药品后，会在收费的时候进行拆分，然后分配库存，如果药品存在多个价格之后，医生那边的价格仅供参考，实际以收费为准，因为收费的时候会根据批次的价格进行拆分重新分配" vertex="1">
           <mxGeometry height="60" width="290" x="50" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-30" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="会把多价格的药品，比如同一个药品，第一次入库1块的。第二次入库2块的，两个批次，则调价的时候会调整为2块" vertex="1">
+          <mxGeometry height="60" width="200" x="-350" y="700" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
