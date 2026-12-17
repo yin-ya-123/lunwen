@@ -18,6 +18,9 @@
             <mxPoint x="30" y="330" as="targetPoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-27" edge="1" parent="1" source="KWuT6DPotYbBxiklzrfz-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="KWuT6DPotYbBxiklzrfz-2" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="1.西药/成药&lt;div&gt;2.可以在采购入库界面的进价框内手动修改进价已达到一药多价的目的&lt;/div&gt;&lt;div&gt;3. 如果在采购入库界面修改进价，那么会同步的修改基础信息目录内的进价(以目前的调价会导致如果第一次进价1块，第二次进价2块，那么调价的时候会把第一次的1块进价调价为2块，产生调价明细)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="300" x="80" y="230" as="geometry" />
         </mxCell>
@@ -54,8 +57,28 @@
         <mxCell id="oZklaoCNATIf0NHkSC2_-12" parent="1" style="whiteSpace=wrap;html=1;" value="区域功能暂无，提交需求了&lt;span style=&quot;color: rgb(51, 204, 102); font-family: &amp;quot;Microsoft Yahei&amp;quot;, Arial, Helvetica, sans-serif, SimSun, SimHei, &amp;quot;STHeiti Light&amp;quot;; font-size: 13px; text-align: left; background-color: rgb(243, 248, 255);&quot;&gt;291599/&lt;/span&gt;&lt;span style=&quot;color: rgb(51, 204, 102); font-family: &amp;quot;Microsoft Yahei&amp;quot;, Arial, Helvetica, sans-serif, SimSun, SimHei, &amp;quot;STHeiti Light&amp;quot;; font-size: 13px; text-align: left; background-color: rgb(243, 248, 255);&quot;&gt;291598&lt;/span&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="-105" y="560" as="geometry" />
         </mxCell>
-        <mxCell id="oZklaoCNATIf0NHkSC2_-14" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="草药提交需求。不让采购入库修改进价，为了避免调价产生进价的数据的问题，相同目录但是价格不一致，还是先走新目录处理。等后续有新流程在处理&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="oZklaoCNATIf0NHkSC2_-17" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="oZklaoCNATIf0NHkSC2_-16">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="420" as="sourcePoint" />
+            <mxPoint x="590" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-14" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="草药提交需求&lt;span style=&quot;color: rgb(51, 204, 102); font-family: &amp;quot;Microsoft Yahei&amp;quot;, Arial, Helvetica, sans-serif, SimSun, SimHei, &amp;quot;STHeiti Light&amp;quot;; font-size: 13px; background-color: rgb(243, 248, 255);&quot;&gt;291594&lt;/span&gt;。不让采购入库修改进价，为了避免调价产生进价的数据的问题，相同目录但是价格不一致，还是先走新目录处理。等后续有新流程在处理&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="100" width="330" x="420" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-18" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-20" connectable="0" parent="oZklaoCNATIf0NHkSC2_-18" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="门诊收费" vertex="1">
+          <mxGeometry relative="1" x="-0.0895" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-16" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="出库给药房&lt;div&gt;是以批次为维度进行出库，批次什么价格就是出库什么价格的&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="270" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="oZklaoCNATIf0NHkSC2_-19" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="医生开药品后，会在收费的时候进行拆分，然后分配库存，如果药品存在多个价格之后，医生那边的价格仅供参考，实际以收费为准，因为收费的时候会根据批次的价格进行拆分重新分配" vertex="1">
+          <mxGeometry height="60" width="290" x="50" y="570" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
