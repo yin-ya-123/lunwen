@@ -18,8 +18,8 @@
             <mxPoint x="30" y="330" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="KWuT6DPotYbBxiklzrfz-2" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="1.西药/成药&lt;div&gt;2.可以在采购入库界面的进价框内手动修改进价已达到一药多价的目的&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="300" x="80" y="230" as="geometry" />
+        <mxCell id="KWuT6DPotYbBxiklzrfz-2" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="1.西药/成药&lt;div&gt;2.可以在采购入库界面的进价框内手动修改进价已达到一药多价的目的&lt;/div&gt;&lt;div&gt;3. 如果在采购入库界面修改进价，那么会同步的修改基础信息目录内的进价(以目前的调价会导致如果第一次进价1块，第二次进价2块，那么调价的时候会把第一次的1块进价调价为2块，产生调价明细)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="300" x="80" y="230" as="geometry" />
         </mxCell>
         <mxCell id="KWuT6DPotYbBxiklzrfz-4" parent="1" style="whiteSpace=wrap;html=1;" value="草药" vertex="1">
           <mxGeometry height="60" width="120" x="450" y="230" as="geometry" />
@@ -31,25 +31,25 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-2" parent="1" style="whiteSpace=wrap;html=1;" value="调价" vertex="1">
-          <mxGeometry height="60" width="120" x="-130" y="240" as="geometry" />
+          <mxGeometry height="60" width="120" x="-205" y="340" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-9" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-6" parent="1" style="whiteSpace=wrap;html=1;" value="总调价" vertex="1">
-          <mxGeometry height="60" width="120" x="-230" y="340" as="geometry" />
+          <mxGeometry height="60" width="120" x="-305" y="440" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-11" edge="1" parent="1" source="oZklaoCNATIf0NHkSC2_-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="oZklaoCNATIf0NHkSC2_-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-8" parent="1" style="whiteSpace=wrap;html=1;" value="批次调价" vertex="1">
-          <mxGeometry height="60" width="120" x="-40" y="340" as="geometry" />
+          <mxGeometry height="60" width="120" x="-105" y="440" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-10" parent="1" style="whiteSpace=wrap;html=1;align=left;" value="调价的检索药品的进价取值DRUG_INFO_CHARGE的进价，售价取值drug_storage" vertex="1">
-          <mxGeometry height="60" width="190" x="-265" y="460" as="geometry" />
+          <mxGeometry height="60" width="190" x="-340" y="560" as="geometry" />
         </mxCell>
         <mxCell id="oZklaoCNATIf0NHkSC2_-12" parent="1" style="whiteSpace=wrap;html=1;" value="区域功能暂无，提交需求了&lt;span style=&quot;color: rgb(51, 204, 102); font-family: &amp;quot;Microsoft Yahei&amp;quot;, Arial, Helvetica, sans-serif, SimSun, SimHei, &amp;quot;STHeiti Light&amp;quot;; font-size: 13px; text-align: left; background-color: rgb(243, 248, 255);&quot;&gt;291599/&lt;/span&gt;&lt;span style=&quot;color: rgb(51, 204, 102); font-family: &amp;quot;Microsoft Yahei&amp;quot;, Arial, Helvetica, sans-serif, SimSun, SimHei, &amp;quot;STHeiti Light&amp;quot;; font-size: 13px; text-align: left; background-color: rgb(243, 248, 255);&quot;&gt;291598&lt;/span&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="-40" y="460" as="geometry" />
+          <mxGeometry height="60" width="120" x="-115" y="560" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
